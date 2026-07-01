@@ -1,0 +1,342 @@
+canonical_identifier: bkk:krp/KR6p0120/v1
+canonical_location: https://kanripo.org/bkk/KR6p0120/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 啟信雜說
+  identifiers:
+    alt_id:
+    - X62n1201
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X62/X62n1201.xml
+    old_id: X62n1201
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0120_000.yaml, hash: 'sha256:4e2e71b2520c94819405fc4ed77f7d9c08e97cf2302aa16181b5c8f353a30309'}
+  - {seq: 1, filename: KR6p0120_001.yaml, hash: 'sha256:e495597e39d30c8beb0675ac4e497f47ce151b65aa5dea762b8e425ee6591931'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6p0120_001.markers.yaml, hash: 'sha256:3bb77028cd1ecd5900906d2122f53d0f6f24ac2f0a8d5a838575efefff4d2a2a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 7382
+  label: 啟信雜說
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-2
+    span:
+    - body
+    - 145
+    - 145
+  label: 啟信雜說目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-3
+    span:
+    - body
+    - 316
+    - 316
+  label: 如如居士顏丙勸修行文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-4
+    span:
+    - body
+    - 1140
+    - 1140
+  label: 理障更甚於欲
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-5
+    span:
+    - body
+    - 1478
+    - 1478
+  label: 先要知三世之說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-6
+    span:
+    - body
+    - 1601
+    - 1601
+  label: 又要明因果之理
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-7
+    span:
+    - body
+    - 1784
+    - 1784
+  label: 三世之理孔子必定說過
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-8
+    span:
+    - body
+    - 2103
+    - 2103
+  label: 智者勿以短命自待
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-9
+    span:
+    - body
+    - 2236
+    - 2236
+  label: 有智者不可隘其見聞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-10
+    span:
+    - body
+    - 2880
+    - 2880
+  label: 藏經不可不讀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-11
+    span:
+    - body
+    - 3186
+    - 3186
+  label: 奘師善於啟發
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-12
+    span:
+    - body
+    - 3379
+    - 3379
+  label: 當於肉軀生厭離心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-13
+    span:
+    - body
+    - 3649
+    - 3649
+  label: 大孝人不願入胎
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-14
+    span:
+    - body
+    - 3999
+    - 3999
+  label: 大貴人須知自慚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-15
+    span:
+    - body
+    - 4316
+    - 4316
+  label: 蠶繭喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-16
+    span:
+    - body
+    - 4550
+    - 4550
+  label: 籪籃喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-17
+    span:
+    - body
+    - 4692
+    - 4692
+  label: 馬喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-18
+    span:
+    - body
+    - 4872
+    - 4872
+  label: 野狐喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-19
+    span:
+    - body
+    - 5084
+    - 5084
+  label: 歸咎冥王
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-20
+    span:
+    - body
+    - 5292
+    - 5292
+  label: 撲燈蛾
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-21
+    span:
+    - body
+    - 5389
+    - 5389
+  label: 窗內蠅
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-22
+    span:
+    - body
+    - 5481
+    - 5481
+  label: 調馬四法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-23
+    span:
+    - body
+    - 5651
+    - 5651
+  label: 眼藥
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-24
+    span:
+    - body
+    - 5828
+    - 5828
+  label: 有願必遂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-25
+    span:
+    - body
+    - 5992
+    - 5992
+  label: 為僧者不可不修淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-26
+    span:
+    - body
+    - 6293
+    - 6293
+  label: 高僧亦宜修淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-27
+    span:
+    - body
+    - 6445
+    - 6445
+  label: 不可甘心作鬼
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-28
+    span:
+    - body
+    - 6691
+    - 6691
+  label: 九類皆當往生
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-29
+    span:
+    - body
+    - 7038
+    - 7038
+  label: 念佛無枉用之力
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0120_X_001-mulu-30
+    span:
+    - body
+    - 7149
+    - 7149
+  label: 人間勝事無如念佛
+  type: mulu
+  level: 1
+hash: sha256:9603f6a16a80f9aac7372983b8d9a09f80d2389808e9b72bf8bcfee569c7ec66
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

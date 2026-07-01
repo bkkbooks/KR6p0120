@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0120/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 啟信雜說
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X62/X62n1201.xml
+    old_id: X62n1201
+hash: sha256:4e2e71b2520c94819405fc4ed77f7d9c08e97cf2302aa16181b5c8f353a30309
