@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0120/v1
 canonical_location: https://kanripo.org/bkk/KR6p0120/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 啟信雜說
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0120_000.yaml, hash: 'sha256:4e2e71b2520c94819405fc4ed77f7d9c08e97cf2302aa16181b5c8f353a30309'}
-  - {seq: 1, filename: KR6p0120_001.yaml, hash: 'sha256:331b04e593199582d41377c6dcb0cb78950bbd22fbb08ff17ad3ef210a470841'}
+  - {seq: 1, filename: KR6p0120_001.yaml, hash: 'sha256:efc9b8df35ca9b66d3f0e52a9f0bcef1b1b05d653fa0bd91267db4fd7fc5b024'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6p0120_000.markers.yaml, hash: 'sha256:a2a3ec69488bf79679d16a21a7f711ce654cb97c73ef6e947ac1346a1577ed42'}
-  - {seq: 1, role: markers, filename: assets/KR6p0120_001.markers.yaml, hash: 'sha256:af6cff07447e3fd5840105adaa20deb2db731f8b82965f02d71719453c01346b'}
+  - {seq: 1, role: markers, filename: assets/KR6p0120_001.markers.yaml, hash: 'sha256:9bcaeb125fa1cc63927e59fb641660365261b35f30540d13edacb4ca292e8b73'}
 table_of_contents:
 - ref:
     seq: 1
@@ -337,4 +337,7 @@ table_of_contents:
   label: 人間勝事無如念佛
   type: mulu
   level: 1
-hash: sha256:374704bfa45ee271ad40725ea46b4fb901d8a9e4bd8460f8291fdc14a614bb8a
+hash: sha256:1b5ca7c62407062997babe47e84d6ec7a9ba7a4fe33994de70213b885b225664
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
